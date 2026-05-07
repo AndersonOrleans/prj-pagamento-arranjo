@@ -1,0 +1,6 @@
+
+
+
+Matrícula do aluno | Nome do Aluno | Mês de referência | Parcela de N° | Método de Pagamento (Dinheiro/Pix/Cartão) | Valor | Status (Pago/Pendente/Atrasado)
+
+
